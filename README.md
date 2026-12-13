@@ -1,26 +1,26 @@
-# Agenzeo – SEO Agency Manager PHP Script with Rank Tracking
+# Agenzeo: self-hosted SEO agency management software you own
 
-**[Get it on PhpDeals](https://phpdeals.com/php-scripts/agenzeo-seo-agency-manager)** · [Try the live demo](https://phpdeals.com/php-scripts/agenzeo-seo-agency-manager) · [Product overview page](https://phpdeals.github.io/agenzeo-seo-agency-manager/)
+**Own your SEO agency platform instead of renting a stack of tools.** Agenzeo is a self-hosted PHP script for rank tracking, white-label client reporting, link outreach and client management.
 
-[![Agenzeo](https://phpdeals.com/uploads/items/130/a7a8d1ebfb9cf734-1280.webp)](https://phpdeals.com/php-scripts/agenzeo-seo-agency-manager)
+**[Get it on PhpDeals](https://phpdeals.com/c/4sjzm8t8)** · [Live demo](https://phpdeals.com/c/4sjzm8t8) · [Email me the demo](https://phpdeals.com/c/4sjzm8t8#dm-email) · [Features and price](https://phpdeals.com/c/4sjzm8t8) · [Overview page](https://phpdeals.github.io/agenzeo-seo-agency-manager/)
 
-Run your SEO agency from one self-hosted panel: clients, rank tracking, Search Console and GA4, link building, outreach, site audits, AI search visibility, white-label scheduled reports and a client portal. Your own API keys with caps. No per-seat fees.
+[![Agenzeo cover: Run your whole SEO agency](https://phpdeals.com/uploads/items/130/a7a8d1ebfb9cf734-1280.webp)](https://phpdeals.com/c/4sjzm8t8)
 
-## Highlights
+From **$69**, one-time licence. Lifetime updates while your licence is active, 6 months of support.
 
-- **One panel instead of a stack of tools:** rankings, Search Console, links, outreach, audits, AI visibility and reports.
-- **You control data costs:** your own DataForSEO, SerpApi or Serper key, with monthly caps per agency and per website, alerts and a forecast.
-- **Reports that send themselves:** white-label, on a schedule, as PDF, a live link or a WhatsApp share.
-- **AI search visibility:** see how your clients appear across ChatGPT, Perplexity, Gemini and Google AI Overviews.
-- **Know your margins:** client health scores and profitability per client.
-- **Self-hosted:** your clients' data stays on your server, with no monthly per-seat fees.
+## Why Agenzeo
 
-## Full details
+- **Own it instead of renting it:** A one-time licence and the full PHP source. Adding a client or a team member does not add a monthly seat fee.
+- **Reports that send themselves:** White-label reports run weekly, fortnightly, monthly, quarterly or on your own schedule, as a PDF, a secure live link or a WhatsApp share.
+- **Data costs you control:** Bring your own data provider key. Monthly caps, alerts and a forecast show what rank checks will cost before the bill arrives.
+- **AI search visibility built in:** Follow how client websites are mentioned and cited across ChatGPT, Perplexity, Gemini and Google AI Overviews.
+- **Profit per client, not just rankings:** Health scores and profitability views show which retainers are worth keeping and which need attention.
+- **Your clients' data stays with you:** Rankings, reports and access details sit on your own server.
 
-Features, screenshots, requirements and pricing are on the **[Agenzeo product page](https://phpdeals.com/php-scripts/agenzeo-seo-agency-manager)**.
+## Get it
 
-**[Get it on PhpDeals](https://phpdeals.com/php-scripts/agenzeo-seo-agency-manager)** · [Try the live demo](https://phpdeals.com/php-scripts/agenzeo-seo-agency-manager) · [Product overview page](https://phpdeals.github.io/agenzeo-seo-agency-manager/)
+**[Get it on PhpDeals](https://phpdeals.com/c/4sjzm8t8)** · [Live demo](https://phpdeals.com/c/4sjzm8t8) · [Email me the demo](https://phpdeals.com/c/4sjzm8t8#dm-email) · [Features and price](https://phpdeals.com/c/4sjzm8t8) · [Overview page](https://phpdeals.github.io/agenzeo-seo-agency-manager/)
 
 ---
 
-This repository holds the product's overview page only. It does not contain the script or any download.
+This repository holds the product's overview page only. It does not contain the script or any download. Agenzeo is sold on [PhpDeals](https://phpdeals.com/c/4sjzm8t8).
