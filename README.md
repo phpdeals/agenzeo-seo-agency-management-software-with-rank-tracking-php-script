@@ -1,25 +1,81 @@
-# Agenzeo: self-hosted SEO agency management software you own
+# Agenzeo: SEO agency management software with rank tracking, on your own server
 
-**Own your SEO agency platform instead of renting a stack of tools.** Agenzeo is a self-hosted PHP script for rank tracking, white-label client reporting, link outreach and client management.
+**Agenzeo is SEO agency management software with rank tracking that you host yourself.** It brings rankings, Search Console and GA4 data, site audits, link outreach, AI search visibility and white-label client reports into one PHP panel. Clients get a branded portal, and the data stays on your server.
 
-**[Get it on PhpDeals](https://phpdeals.com/c/4sjzm8t8)** · [Live demo](https://phpdeals.com/c/4sjzm8t8) · [Email me the demo](https://phpdeals.com/c/4sjzm8t8#dm-email) · [Features and price](https://phpdeals.com/c/4sjzm8t8) · [Overview page](https://phpdeals.github.io/agenzeo-seo-agency-manager/)
+**[Agenzeo features and price on PhpDeals](https://phpdeals.com/c/4sjzm8t8)** · [Live demo](https://phpdeals.com/c/4sjzm8t8) · [Email me the demo](https://phpdeals.com/c/4sjzm8t8#dm-email) · [Agenzeo overview page](https://phpdeals.github.io/agenzeo-seo-agency-management-software-with-rank-tracking-php-script/)
 
-[![Agenzeo cover: Run your whole SEO agency](https://phpdeals.com/uploads/items/130/a7a8d1ebfb9cf734-1280.webp)](https://phpdeals.com/c/4sjzm8t8)
+[![Agenzeo cover: Run your whole SEO agency](images/agenzeo-cover-run-your-whole-seo-agency-screenshot.webp)](https://phpdeals.github.io/agenzeo-seo-agency-management-software-with-rank-tracking-php-script/)
 
 From **$69**, one-time licence. Lifetime updates while your licence is active, 6 months of support.
 
 ## Why Agenzeo
 
-- **Own it instead of renting it:** A one-time licence and the full PHP source. Adding a client or a team member does not add a monthly seat fee.
-- **Reports that send themselves:** White-label reports run weekly, fortnightly, monthly, quarterly or on your own schedule, as a PDF, a secure live link or a WhatsApp share.
-- **Data costs you control:** Bring your own data provider key. Monthly caps, alerts and a forecast show what rank checks will cost before the bill arrives.
-- **AI search visibility built in:** Follow how client websites are mentioned and cited across ChatGPT, Perplexity, Gemini and Google AI Overviews.
-- **Profit per client, not just rankings:** Health scores and profitability views show which retainers are worth keeping and which need attention.
-- **Your clients' data stays with you:** Rankings, reports and access details sit on your own server.
+- **One panel instead of a tool stack:** Rankings, Search Console, links, outreach, audits, AI visibility, reports and invoices live in the same place.
+- **Data costs you can cap:** Use your own DataForSEO, SerpApi or Serper key. Monthly caps per agency and per website, alerts and a forecast keep spending predictable.
+- **White-label SEO reports on a schedule:** Weekly, every two weeks, monthly, quarterly or custom. Send as a PDF, a secure live link or a WhatsApp share, with tracking.
+- **AI search visibility built in:** See how client websites are mentioned and cited across ChatGPT, Perplexity, Gemini and Google AI Overviews.
+- **Margins you can see per client:** Client health scores and profitability per client show where your time and money go.
+- **Client data on your server:** Rankings, reports and an encrypted vault of client logins stay in your own database, with no monthly per-seat fees.
+
+## Features
+
+### Agency command centre
+
+- KPIs with trends: retainer revenue, active clients, top-10 keywords, links live and outreach reply rate
+- Organic clicks, impressions and AI mentions over 7, 30, 90 days or 12 months, against the previous period
+- Ranking distribution, outreach funnel and alerts for lost links, top-10 drops and disconnected accounts
+- Deliverables heatmap and an AI briefing of what needs attention
+- API spend against your monthly cap, with a forecast
+
+### Rank tracking and keyword research
+
+- Rank tracking, top 20 by default, with history, distribution and movers
+- AI Overview flag on keywords that show one
+- Alerts when a keyword enters or leaves the top 10
+- Keyword research and keyword-to-page mapping with cannibalisation warnings
+- Google update notes on charts, manual entry and CSV import
+
+### Search Console and GA4 sync, plus a site audit tool
+
+- Search Console and GA4 sync with a 16-month backfill, through your own Google app
+- AI-referral sessions from GA4
+- Index monitor with robots.txt and sitemap change alerts
+- Core Web Vitals, uptime, SSL and domain expiry
+- Crawler built for shared hosting: up to 500 pages, 20+ checks, health score trend and CSV export
+
+### Link building outreach from your own mailboxes
+
+- Opportunity finder for competitor gaps, footprints, broken links and unlinked mentions, with scoring
+- Contact finder, with optional Hunter
+- Templates and sequences over your own SMTP and IMAP, with sending limits and working hours
+- Open and click tracking, unsubscribe and a do-not-contact list
+- Pipeline board, link log with a live/lost checker, vendor directory and disavow builder
+
+### AI search visibility
+
+- Prompts per website across ChatGPT, Perplexity, Gemini and Google AI Overviews
+- Mention and citation detection
+- Competitor share of voice
+
+### Reports and the SEO client portal
+
+- White-label report template builder
+- Schedules in each client's time zone, reviewed first or sent automatically
+- PDF, secure live link and WhatsApp sharing, with tracking
+- AI summary in plain words
+- Portal with overview, rankings, reports, content approvals, deliverables and invoices
+
+### Running the business
+
+- Clients, websites, SEO packages and monthly deliverables
+- Retainer invoices from the same panel
+- Encrypted logins vault for client access
+- Content planner with calendar, board, workflow, AI brief helper and client approval
+- Lead capture by JS snippet and webhooks, with channel attribution and call logging
 
 ## Get it
 
-**[Get it on PhpDeals](https://phpdeals.com/c/4sjzm8t8)** · [Live demo](https://phpdeals.com/c/4sjzm8t8) · [Email me the demo](https://phpdeals.com/c/4sjzm8t8#dm-email) · [Features and price](https://phpdeals.com/c/4sjzm8t8) · [Overview page](https://phpdeals.github.io/agenzeo-seo-agency-manager/)
+**[Agenzeo features and price on PhpDeals](https://phpdeals.com/c/4sjzm8t8)** · [Live demo](https://phpdeals.com/c/4sjzm8t8) · [Email me the demo](https://phpdeals.com/c/4sjzm8t8#dm-email) · [Agenzeo overview page](https://phpdeals.github.io/agenzeo-seo-agency-management-software-with-rank-tracking-php-script/)
 
 ---
 

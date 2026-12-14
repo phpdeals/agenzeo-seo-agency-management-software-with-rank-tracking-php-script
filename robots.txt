@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phpdeals.github.io/agenzeo-seo-agency-management-software-with-rank-tracking-php-script/sitemap.xml
